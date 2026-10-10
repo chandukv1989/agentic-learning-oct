@@ -1,0 +1,7 @@
+{
+    "agent_name": "Chittinaidu",
+    "model_engine": "deepseek-chat",
+    "temperature": 0.5,
+    "max_retries": 3,
+    "is_active": true
+}
