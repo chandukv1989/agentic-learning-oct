@@ -25,3 +25,8 @@ dist/
 .vscode/
 .idea/
 .DS_Store
+
+# Generated data (rebuilt by the scripts)
+*.db
+faiss_*_db/
+.runtime/
