@@ -1,0 +1,26 @@
+### Check API health
+GET http://localhost:8000/health
+
+### Upload a PDF (use the returned document_id below)
+POST http://localhost:8000/api/upload
+Content-Type: multipart/form-data; boundary=lesson
+
+--lesson
+Content-Disposition: form-data; name="description"
+
+Stories for the build-along
+--lesson
+Content-Disposition: form-data; name="file"; filename="Grandma's Bag of Stories by Sudha Murthy.pdf"
+Content-Type: application/pdf
+
+< ../Grandma's Bag of Stories by Sudha Murthy.pdf
+--lesson--
+
+### Ask a question; replace DOCUMENT_ID with upload response value
+POST http://localhost:8000/api/query
+Content-Type: application/json
+
+{
+  "question": "What did the girl learn by sharing food?",
+  "document_id": "DOCUMENT_ID"
+}
